@@ -1,0 +1,733 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Turísticos del Norte — Autobuses Monterrey ⇄ Coatzacoalcos | Minatitlán, Veracruz</title>
+  <meta name="description" content="Turísticos del Norte: transporte foráneo y turístico con salida diaria entre Monterrey y Coatzacoalcos (1:00 pm y 3:00 pm) y cobertura a 39 destinos en México. Con base en Minatitlán, Veracruz. Reserva tu boleto por WhatsApp.">
+  <meta name="keywords" content="turisticos del norte, autobuses monterrey coatzacoalcos, transporte turistico veracruz, autobuses foraneos minatitlan, boletos monterrey coatzacoalcos, camiones turisticos veracruz, salida a todo veracruz">
+  <meta property="og:title" content="Turísticos del Norte — Autobuses Monterrey ⇄ Coatzacoalcos">
+  <meta property="og:description" content="Salida diaria 1:00 pm y 3:00 pm entre Monterrey y Coatzacoalcos, más cobertura a 39 destinos en México. La experiencia hace la diferencia.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="imagenes/flota-frontal-plata.webp">
+  <meta property="og:locale" content="es_MX">
+  <link rel="icon" type="image/png" sizes="32x32" href="imagenes/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="imagenes/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- LOADER -->
+<div id="loader" aria-hidden="true">
+  <div class="ld-logo">
+    <div class="ld-ring"></div>
+    <img src="imagenes/logo-nb.webp" alt="" class="ld-mark" width="96" height="96">
+  </div>
+  <div class="ld-brand">
+    <p class="ld-name">Turísticos <em>del Norte</em></p>
+    <p class="ld-tag">La experiencia hace la diferencia</p>
+  </div>
+  <div class="ld-progress">
+    <div class="ld-track"><div class="ld-fill"></div></div>
+    <p class="ld-note">Cargando</p>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav id="nav" role="navigation" aria-label="Menú principal">
+  <div class="nav-wrap">
+    <a href="#hero" class="logo" aria-label="Turísticos del Norte — Inicio">
+      <img src="imagenes/logo-nb.webp" alt="Turísticos del Norte" class="logo-mark" width="52" height="52">
+      <span class="logo-word">TURÍSTICOS <em>DEL NORTE</em></span>
+    </a>
+    <ul class="nav-links" role="list">
+      <li><a href="#nosotros">Nosotros</a></li>
+      <li><a href="#ruta-principal">Ruta Principal</a></li>
+      <li><a href="#destinos">Destinos</a></li>
+      <li><a href="#flotilla">Flotilla</a></li>
+      <li><a href="#por-que">Ventajas</a></li>
+      <li><a href="#contacto" class="nav-cta">Reservar</a></li>
+    </ul>
+    <button class="hamburger" id="ham" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div id="mob" class="mob-menu" role="navigation" aria-label="Menú móvil">
+  <a href="#nosotros">Nosotros</a>
+  <a href="#ruta-principal">Ruta Principal</a>
+  <a href="#destinos">Destinos</a>
+  <a href="#flotilla">Flotilla</a>
+  <a href="#por-que">Ventajas</a>
+  <a href="#contacto">Reservar</a>
+</div>
+
+<main>
+
+<!-- HERO -->
+<section id="hero" aria-label="Encabezado principal">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="hero-ov" aria-hidden="true"></div>
+  <canvas id="pcanvas" aria-hidden="true"></canvas>
+
+  <div class="hero-body">
+    <div class="wrap">
+      <p class="hero-eyebrow rev">Turísticos del Norte · Transporte foráneo y turístico</p>
+      <h1 class="hero-h1">
+        <span class="h1-line"><span class="h1-inner">Monterrey</span></span>
+        <span class="h1-line"><span class="h1-inner">⇄ Coatzacoalcos</span></span>
+        <span class="h1-line h1-accent"><span class="h1-inner"><span class="accent-type" id="heroType" data-text="Salidas diarias 1:00 pm y 3:00 pm"></span></span></span>
+      </h1>
+      <p class="hero-p rev">
+        Autobuses turísticos con salida diaria entre Monterrey y Coatzacoalcos, más cobertura a 39 destinos en el norte, centro, Pacífico y Golfo de México. Puntualidad y experiencia en cada kilómetro.
+      </p>
+      <div class="hero-btns rev">
+        <a href="https://wa.me/529222030583?text=Hola%2C%20quiero%20reservar%20un%20viaje%20en%20la%20ruta%20Monterrey%20-%20Coatzacoalcos" target="_blank" rel="noopener noreferrer" class="btn-primary">
+          Reservar por WhatsApp
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <a href="#destinos" class="btn-secondary">Ver Todos los Destinos</a>
+      </div>
+      <div class="hero-badge rev">
+        <span class="hb-dot"></span>
+        <span class="hb-text">&ldquo;La experiencia hace la diferencia&rdquo;</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-stats" aria-label="Cifras clave">
+    <div class="wrap">
+      <div class="stats-row">
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="2" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Salidas diarias Monterrey ⇄ Coatzacoalcos</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="39" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Destinos en todo México</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val" data-hero-count="5" data-prefix="" data-suffix="">0</span>
+          <span class="stat-lbl">Rutas foráneas troncales</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val">Minatitlán</span>
+          <span class="stat-lbl">Oficina matriz, Veracruz</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-deco" aria-hidden="true">
+    <div class="hero-orb hero-orb--1"></div>
+    <div class="hero-orb hero-orb--2"></div>
+    <div class="hero-beam"></div>
+  </div>
+</section>
+
+<!-- TRUST / DESTINATIONS MARQUEE -->
+<section id="trust" aria-label="Destinos que atendemos">
+  <div class="wrap">
+    <p class="trust-label rev">Viajamos a</p>
+  </div>
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span class="m-chip">Monterrey</span>
+      <span class="m-chip">Coatzacoalcos</span>
+      <span class="m-chip">Tampico</span>
+      <span class="m-chip">Nuevo Laredo</span>
+      <span class="m-chip">Saltillo</span>
+      <span class="m-chip">Piedras Negras</span>
+      <span class="m-chip">Ciudad Acuña</span>
+      <span class="m-chip">Querétaro</span>
+      <span class="m-chip">San Luis Potosí</span>
+      <span class="m-chip">Zacatecas</span>
+      <span class="m-chip">Torreón</span>
+      <span class="m-chip">Chihuahua</span>
+      <span class="m-chip">Ciudad Juárez</span>
+      <span class="m-chip">Guadalajara</span>
+      <span class="m-chip">Mazatlán</span>
+      <span class="m-chip">Culiacán</span>
+      <span class="m-chip">Los Mochis</span>
+      <span class="m-chip">Hermosillo</span>
+      <span class="m-chip">Mexicali</span>
+      <span class="m-chip">Tijuana</span>
+      <span class="m-chip">Veracruz Puerto</span>
+      <span class="m-chip">Cancún</span>
+      <!-- duplicate for seamless loop -->
+      <span class="m-chip" aria-hidden="true">Monterrey</span>
+      <span class="m-chip" aria-hidden="true">Coatzacoalcos</span>
+      <span class="m-chip" aria-hidden="true">Tampico</span>
+      <span class="m-chip" aria-hidden="true">Nuevo Laredo</span>
+      <span class="m-chip" aria-hidden="true">Saltillo</span>
+      <span class="m-chip" aria-hidden="true">Piedras Negras</span>
+      <span class="m-chip" aria-hidden="true">Ciudad Acuña</span>
+      <span class="m-chip" aria-hidden="true">Querétaro</span>
+      <span class="m-chip" aria-hidden="true">San Luis Potosí</span>
+      <span class="m-chip" aria-hidden="true">Zacatecas</span>
+      <span class="m-chip" aria-hidden="true">Torreón</span>
+      <span class="m-chip" aria-hidden="true">Chihuahua</span>
+      <span class="m-chip" aria-hidden="true">Ciudad Juárez</span>
+      <span class="m-chip" aria-hidden="true">Guadalajara</span>
+      <span class="m-chip" aria-hidden="true">Mazatlán</span>
+      <span class="m-chip" aria-hidden="true">Culiacán</span>
+      <span class="m-chip" aria-hidden="true">Los Mochis</span>
+      <span class="m-chip" aria-hidden="true">Hermosillo</span>
+      <span class="m-chip" aria-hidden="true">Mexicali</span>
+      <span class="m-chip" aria-hidden="true">Tijuana</span>
+      <span class="m-chip" aria-hidden="true">Veracruz Puerto</span>
+      <span class="m-chip" aria-hidden="true">Cancún</span>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="nosotros" class="section bg-white">
+  <div class="wrap">
+    <div class="about-grid">
+      <div class="about-img-wrap rev from-l">
+        <div class="about-img-main">
+          <img
+            src="imagenes/flota-frontal-plata.webp"
+            alt="Autobús de turismo de Turísticos del Norte listo para salir a carretera" loading="lazy" width="1920" height="1440">
+        </div>
+        <div class="about-accent">
+          <p class="a-num">39</p>
+          <p class="a-lbl">Destinos en México</p>
+        </div>
+      </div>
+      <div class="about-text rev">
+        <p class="eyebrow rev">Quiénes somos</p>
+        <h2 class="heading">La Experiencia Hace la Diferencia</h2>
+        <p>Turísticos del Norte es una empresa de transporte de pasajeros foráneo y turístico con base en Minatitlán, Veracruz. Nuestra ruta insignia conecta Monterrey y Coatzacoalcos todos los días del año, con salidas puntuales a la 1:00 pm y a las 3:00 pm.</p>
+        <p>Más allá de esa ruta diaria, operamos una red de corredores foráneos que llegan a 39 destinos en el norte, centro, Pacífico y Golfo de México — desde Ciudad Juárez y Tijuana hasta Cancún. Detrás de cada viaje hay una promesa simple: puntualidad, seguridad y la experiencia de una empresa que conoce el camino.</p>
+        <blockquote class="brand-quote">&ldquo;Turísticos del Norte agradece su puntualidad — Veracruz los espera con los brazos abiertos.&rdquo;</blockquote>
+        <div class="about-stats">
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="2" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Salidas diarias, ruta principal</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="5" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Rutas foráneas troncales</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n" data-count="39" data-prefix="" data-suffix=""></p>
+            <p class="a-stat-l">Destinos en toda la república</p>
+          </div>
+          <div class="a-stat">
+            <p class="a-stat-n">Ver.</p>
+            <p class="a-stat-l">Sede en Minatitlán</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RUTA PRINCIPAL -->
+<section id="ruta-principal" class="section bg-navy has-bg-photo">
+  <div class="section-bg-photo" style="background-image:url('imagenes/route-bg.webp')" aria-hidden="true"></div>
+  <div class="section-bg-overlay" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="section-head section-head--center">
+      <span class="route-badge rev">Ruta Principal</span>
+      <h2 class="heading heading--white rev">Monterrey <span class="route-arrow">⇄</span> Coatzacoalcos</h2>
+      <p class="sub sub--white rev">El corredor que viajamos todos los días del año, conectando el norte de México con el Golfo de Veracruz.</p>
+    </div>
+
+    <div class="route-panel rev">
+      <div class="route-map" aria-hidden="true">
+        <span class="route-city route-city--a">Monterrey</span>
+        <div class="route-line">
+          <span class="route-bus">
+            <svg width="26" height="18" viewBox="0 0 26 18" fill="none" aria-hidden="true">
+              <rect x="1" y="1" width="24" height="12" rx="2.5" fill="#C9A227"/>
+              <rect x="3.5" y="3" width="5" height="4.5" rx="0.7" fill="#0B1E3D"/>
+              <rect x="10" y="3" width="5" height="4.5" rx="0.7" fill="#0B1E3D"/>
+              <rect x="16.5" y="3" width="5" height="4.5" rx="0.7" fill="#0B1E3D"/>
+              <circle cx="6.5" cy="15.5" r="2" fill="#16181D"/>
+              <circle cx="19.5" cy="15.5" r="2" fill="#16181D"/>
+            </svg>
+          </span>
+        </div>
+        <span class="route-city route-city--b">Coatzacoalcos</span>
+      </div>
+
+      <div class="route-schedules">
+        <div class="sched-card">
+          <span class="sched-time">1:00 <em>PM</em></span>
+          <span class="sched-lbl">Salida diaria</span>
+        </div>
+        <div class="sched-card">
+          <span class="sched-time">3:00 <em>PM</em></span>
+          <span class="sched-lbl">Salida diaria</span>
+        </div>
+        <div class="sched-card sched-card--accent">
+          <span class="sched-time">365</span>
+          <span class="sched-lbl">Días al año de servicio</span>
+        </div>
+      </div>
+
+      <a href="https://wa.me/529222030583?text=Hola%2C%20quiero%20reservar%20un%20viaje%20en%20la%20ruta%20Monterrey%20-%20Coatzacoalcos" target="_blank" rel="noopener noreferrer" class="btn-primary btn-primary--center">
+        Reservar Este Viaje
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- OTROS DESTINOS -->
+<section id="destinos" class="section bg-off">
+  <div class="wrap">
+    <div class="section-head section-head--center">
+      <p class="eyebrow rev">Más allá de la ruta principal</p>
+      <h2 class="heading rev">Cobertura Nacional, Rutas Foráneas</h2>
+      <p class="sub rev">Además de nuestro servicio diario, viajamos por todo México a través de estos corredores.</p>
+    </div>
+
+    <div class="routes-grid">
+      <div class="route-card rev d1">
+        <span class="route-card-num" aria-hidden="true">01</span>
+        <h3>Ruta por Autopista</h3>
+        <p class="route-card-cities">Tampico · Monterrey · Nuevo Laredo · Saltillo · Ramos Arizpe · Piedras Negras · Ciudad Acuña</p>
+      </div>
+      <div class="route-card rev d2">
+        <span class="route-card-num" aria-hidden="true">02</span>
+        <h3>Ruta Centro</h3>
+        <p class="route-card-cities">Querétaro · San Luis Potosí · Zacatecas · Gómez Palacio · Torreón · Delicias · Jiménez · Chihuahua · Ciudad Juárez</p>
+      </div>
+      <div class="route-card rev d3">
+        <span class="route-card-num" aria-hidden="true">03</span>
+        <h3>Ruta Pacífico</h3>
+        <p class="route-card-cities">Guadalajara · Nayarit · Mazatlán · Culiacán · Guasave · Los Mochis · Hermosillo · Guaymas · Cd. Obregón · Nogales · Agua Prieta · Mexicali · Tecate · Tijuana</p>
+      </div>
+      <div class="route-card rev d4">
+        <span class="route-card-num" aria-hidden="true">04</span>
+        <h3>Salida a Todo Veracruz</h3>
+        <p class="route-card-cities">Tampico · Tuxpan · Nautla · Cardel · Veracruz Puerto · Cosamaloapan · Acayucan · Coatzacoalcos · Minatitlán</p>
+      </div>
+    </div>
+
+    <div class="featured-dest rev">
+      <p class="featured-dest-lbl">Destinos destacados</p>
+      <div class="featured-dest-chips">
+        <span class="fd-chip">Monterrey</span>
+        <span class="fd-chip">Ciudad Juárez</span>
+        <span class="fd-chip">Tijuana</span>
+        <span class="fd-chip">Cancún</span>
+      </div>
+    </div>
+
+    <div class="route-note rev">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#C9A227" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="10"/>
+        <line x1="12" y1="8" x2="12" y2="12.5"/>
+        <line x1="12" y1="16" x2="12.01" y2="16"/>
+      </svg>
+      <p>Las rutas foráneas de largo recorrido (Autopista, Centro, Pacífico y destinos destacados) salen <strong>martes, jueves y sábado</strong>, servicio por pista de <strong>7:00 am a 1:00 pm</strong> — un horario distinto al de nuestra ruta diaria Monterrey ⇄ Coatzacoalcos. Confirma tu horario exacto al reservar.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BRAND STATEMENT -->
+<section id="frase" class="statement-banner has-bg-photo" aria-label="Mensaje de marca">
+  <div class="section-bg-photo" style="background-image:url('imagenes/statement-bg.webp')" aria-hidden="true"></div>
+  <div class="section-bg-overlay" aria-hidden="true"></div>
+  <div class="wrap statement-wrap">
+    <p class="statement-eyebrow rev">Turísticos del Norte</p>
+    <p class="statement-quote rev">&ldquo;La experiencia hace la diferencia&rdquo;</p>
+    <p class="statement-sub rev">Puntualidad, seguridad y experiencia en cada viaje — de Minatitlán hacia el resto de México.</p>
+  </div>
+</section>
+
+<!-- FLOTILLA -->
+<section id="flotilla" class="section bg-white">
+  <div class="wrap">
+    <div class="prod-header">
+      <div>
+        <p class="eyebrow rev">Nuestra Flotilla</p>
+        <h2 class="heading rev">Unidades Listas para Carretera</h2>
+      </div>
+      <a href="https://wa.me/529222030583" target="_blank" rel="noopener noreferrer" class="btn-outline rev">Reservar por WhatsApp</a>
+    </div>
+    <div class="prod-grid">
+
+      <div class="prod-card rev d1">
+        <div class="prod-photo">
+          <img src="imagenes/flota-frontal-plata.webp" alt="Autobús de turismo de Turísticos del Norte, unidad de la flota" loading="lazy" width="1920" height="1440">
+        </div>
+        <h3>Flota en Circulación</h3>
+        <p>Unidades tipo autobús de turismo, listas para viajes largos por carretera.</p>
+        <span class="prod-pill">Viajes foráneos</span>
+      </div>
+
+      <div class="prod-card rev d2">
+        <div class="prod-photo">
+          <img src="imagenes/flota-roja-carretera.webp" alt="Autobús de Turísticos del Norte en circulación en Minatitlán, Veracruz" loading="lazy" width="1400" height="1050">
+        </div>
+        <h3>Salidas desde Minatitlán</h3>
+        <p>Unidades que parten directamente de nuestra oficina matriz en Las Delicias.</p>
+        <span class="prod-pill">Oficina matriz</span>
+      </div>
+
+      <div class="prod-card rev d3">
+        <div class="prod-photo">
+          <img src="imagenes/flota-blanca-juarez.webp" alt="Autobús de Turísticos del Norte con destino a Ciudad Juárez" loading="lazy" width="1400" height="1050">
+        </div>
+        <h3>Rutas de Largo Recorrido</h3>
+        <p>Cobertura hasta el norte del país, incluyendo la ruta a Ciudad Juárez.</p>
+        <span class="prod-pill">Ruta Centro</span>
+      </div>
+
+      <div class="prod-card rev d4">
+        <div class="prod-photo">
+          <img src="imagenes/interior-asientos.webp" alt="Interior con asientos reclinables de un autobús de Turísticos del Norte" loading="lazy" width="1100" height="1467">
+        </div>
+        <h3>Asientos Reclinables</h3>
+        <p>Interiores pensados para que el trayecto se sienta corto, sin importar el destino.</p>
+        <span class="prod-pill">Comodidad a bordo</span>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="por-que" class="section bg-navy">
+  <div class="wrap">
+    <div class="why-grid">
+      <div class="why-img-wrap rev from-r">
+        <div class="why-img-main">
+          <img
+            src="imagenes/interior-pasillo.webp"
+            alt="Pasillo e interior de un autobús de Turísticos del Norte" loading="lazy" width="1200" height="1440">
+        </div>
+        <div class="why-img-badge">
+          <p class="wib-n">365</p>
+          <p class="wib-l">Días de servicio en la ruta principal</p>
+        </div>
+      </div>
+      <div class="why-content rev">
+        <p class="eyebrow eyebrow--white rev">Por qué elegirnos</p>
+        <h2 class="heading heading--white rev">La Diferencia Turísticos del Norte</h2>
+        <p class="sub sub--white rev">Puntualidad, cobertura y experiencia — así viajamos desde Minatitlán hacia el resto de México.</p>
+        <div class="benefit-list">
+          <div class="benefit">
+            <div class="ben-icon ben-icon-b">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F0C368" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <polyline points="12 6 12 12 16 14"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Puntualidad Comprobada</h4>
+              <p>Nuestra ruta Monterrey ⇄ Coatzacoalcos sale todos los días a la 1:00 pm y a las 3:00 pm.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-g">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F5D488" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/>
+                <line x1="2" y1="12" x2="22" y2="12"/>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Cobertura Nacional</h4>
+              <p>39 destinos a través de 5 rutas foráneas: Autopista, Centro, Pacífico, Veracruz y nuestra ruta diaria.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-b">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#F0C368" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Atención Directa</h4>
+              <p>Varias líneas de reservación disponibles para atenderte por teléfono o WhatsApp sin esperas.</p>
+            </div>
+          </div>
+          <div class="benefit">
+            <div class="ben-icon ben-icon-w">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(247,247,245,.7)" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 11l18-5-5 18-4-8-8-4z"/>
+              </svg>
+            </div>
+            <div>
+              <h4>Experiencia en la Región</h4>
+              <p>Con base en Minatitlán, Veracruz, conocemos el camino entre el Golfo y el norte de México.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CÓMO RESERVAR -->
+<section id="numbers" class="has-bg-photo">
+  <div class="section-bg-photo" style="background-image:url('imagenes/steps-bg.webp')" aria-hidden="true"></div>
+  <div class="section-bg-overlay" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="section-head section-head--center">
+      <p class="eyebrow eyebrow--white rev">Cómo funciona</p>
+      <h2 class="heading heading--white rev">Reserva tu Viaje en 4 Pasos</h2>
+    </div>
+    <div class="numbers-grid">
+      <div class="number-item rev d1">
+        <p class="num-v">01</p>
+        <p class="num-l">Elige tu ruta y horario, principal o foránea</p>
+      </div>
+      <div class="number-item rev d2">
+        <p class="num-v">02</p>
+        <p class="num-l">Contáctanos por WhatsApp o teléfono</p>
+      </div>
+      <div class="number-item rev d3">
+        <p class="num-v">03</p>
+        <p class="num-l">Confirmamos disponibilidad y apartamos tu lugar</p>
+      </div>
+      <div class="number-item rev d4">
+        <p class="num-l">Viajas puntual, cómodo y seguro</p>
+        <p class="num-v">04</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA -->
+<section id="galeria">
+  <div class="wrap">
+    <div class="brands-head rev">
+      <p class="eyebrow eyebrow--white rev">Autenticidad de Marca</p>
+      <h2 class="heading heading--white rev">Conócenos por Dentro</h2>
+      <p class="brands-sub">Nuestra oficina, nuestra gente y nuestras unidades — así es Turísticos del Norte todos los días.</p>
+    </div>
+    <div class="brands-grid">
+      <div class="brand-card rev d1">
+        <div class="brand-card-inner">
+          <img src="imagenes/oficina-fachada.webp" alt="Fachada de la oficina de Turísticos del Norte, sucursal Salida a Todo Veracruz" loading="lazy" width="1400" height="990">
+        </div>
+      </div>
+      <div class="brand-card rev d2">
+        <div class="brand-card-inner">
+          <img src="imagenes/clientes-embarque.webp" alt="Pasajeros abordando una unidad de Turísticos del Norte" loading="lazy" width="1300" height="1200">
+        </div>
+      </div>
+      <div class="brand-card rev d3">
+        <div class="brand-card-inner">
+          <img src="imagenes/interior-pasillo.webp" alt="Interior y pasillo de un autobús de Turísticos del Norte" loading="lazy" width="1200" height="1440">
+        </div>
+      </div>
+      <div class="brand-card rev d4">
+        <div class="brand-card-inner">
+          <img src="imagenes/flota-roja-carretera.webp" alt="Unidad de Turísticos del Norte lista para salir a carretera" loading="lazy" width="1400" height="1050">
+        </div>
+      </div>
+    </div>
+    <p class="brands-note rev">Minatitlán, Veracruz — la base de cada viaje</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contacto" class="section bg-off">
+  <div class="wrap">
+    <div class="contact-grid">
+
+      <div class="contact-info rev from-l">
+        <p class="eyebrow rev">Contáctanos</p>
+        <h2 class="heading">Reserva tu Viaje</h2>
+        <p class="sub" style="margin-bottom:36px">Cuéntanos tu ruta, fecha y número de pasajeros — te confirmamos disponibilidad por WhatsApp o teléfono.</p>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3122E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Oficina matriz</p>
+            <p class="c-value">Instituto Tecnológico #22, Col. Las Delicias, Minatitlán, Veracruz</p>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3122E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Reservaciones general</p>
+            <p class="c-value"><a href="tel:+529222030583">922 203 0583</a> · <a href="tel:+529222030201">922 203 0201</a></p>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3122E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Ruta por Autopista</p>
+            <p class="c-value"><a href="tel:+529221836184">922 183 6184</a></p>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3122E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Salida a Todo Veracruz</p>
+            <p class="c-value"><a href="tel:+528118562671">811 856 2671</a> · <a href="tel:+529221552118">922 155 2118</a></p>
+          </div>
+        </div>
+
+        <div class="c-item">
+          <div class="c-icon">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B3122E" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 1.27h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.91-.91a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 21.73 16.27z"/>
+            </svg>
+          </div>
+          <div>
+            <p class="c-label">Servicio Monterrey, Saltillo y Cd. Juárez</p>
+            <p class="c-value"><a href="tel:+529221358064">922 135 80 64</a></p>
+          </div>
+        </div>
+      </div>
+
+      <div class="rev">
+        <div class="form-wrap">
+          <h3>Solicitar Reservación</h3>
+          <p class="form-sub">Al enviar, se abrirá WhatsApp con tu solicitud lista para enviar.</p>
+          <form id="cForm" novalidate>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="fn">Nombre completo *</label>
+                <input class="fi" type="text" id="fn" name="nombre" placeholder="Su nombre completo" required autocomplete="name">
+              </div>
+              <div class="fg">
+                <label class="fl" for="ft">Teléfono *</label>
+                <input class="fi" type="tel" id="ft" name="telefono" placeholder="922 000 0000" required autocomplete="tel">
+              </div>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fr">Ruta o destino *</label>
+              <select class="fi" id="fr" name="ruta" required>
+                <option value="">Seleccione su ruta</option>
+                <option value="Monterrey ⇄ Coatzacoalcos (ruta principal)">Monterrey ⇄ Coatzacoalcos (ruta principal)</option>
+                <option value="Ruta por Autopista (Tampico–Cd. Acuña)">Ruta por Autopista (Tampico–Cd. Acuña)</option>
+                <option value="Ruta Centro (Querétaro–Cd. Juárez)">Ruta Centro (Querétaro–Cd. Juárez)</option>
+                <option value="Ruta Pacífico (Guadalajara–Tijuana)">Ruta Pacífico (Guadalajara–Tijuana)</option>
+                <option value="Salida a Todo Veracruz">Salida a Todo Veracruz</option>
+                <option value="Otro destino">Otro destino</option>
+              </select>
+            </div>
+            <div class="frow">
+              <div class="fg">
+                <label class="fl" for="ffs">Fecha de viaje *</label>
+                <input class="fi" type="date" id="ffs" name="fecha" required>
+              </div>
+              <div class="fg">
+                <label class="fl" for="fp">Número de pasajeros *</label>
+                <input class="fi" type="number" id="fp" name="pasajeros" min="1" placeholder="Ej. 2" required>
+              </div>
+            </div>
+            <div class="fg">
+              <label class="fl" for="fm">Comentarios adicionales</label>
+              <textarea class="fi" id="fm" name="mensaje" rows="3" placeholder="Horario preferido, equipaje u otro detalle que debamos saber..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+              Reservar por WhatsApp
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">
+          <img src="imagenes/logo-nb.webp" alt="Turísticos del Norte" class="logo-mark" width="44" height="44">
+          <span class="logo-word">TURÍSTICOS <em>DEL NORTE</em></span>
+        </div>
+        <p class="foot-desc">Transporte de pasajeros foráneo y turístico con base en Minatitlán, Veracruz. Ruta diaria Monterrey ⇄ Coatzacoalcos y cobertura a 39 destinos en México.</p>
+      </div>
+      <div>
+        <p class="foot-col-title">Rutas</p>
+        <ul class="foot-links">
+          <li><a href="#ruta-principal">Monterrey ⇄ Coatzacoalcos</a></li>
+          <li><a href="#destinos">Ruta por Autopista</a></li>
+          <li><a href="#destinos">Ruta Centro</a></li>
+          <li><a href="#destinos">Ruta Pacífico</a></li>
+          <li><a href="#destinos">Salida a Todo Veracruz</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Empresa</p>
+        <ul class="foot-links">
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#flotilla">Flotilla</a></li>
+          <li><a href="#por-que">Ventajas</a></li>
+          <li><a href="#galeria">Galería</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="foot-col-title">Contacto</p>
+        <ul class="foot-links">
+          <li><a href="tel:+529222030583">922 203 0583</a></li>
+          <li><a href="tel:+529222030201">922 203 0201</a></li>
+          <li><a href="tel:+529221552118">922 155 2118</a></li>
+          <li><a href="#contacto">Reservar Viaje</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p>© 2026 <span>Turísticos del Norte</span>. Todos los derechos reservados.</p>
+      <p>Instituto Tecnológico #22, Col. Las Delicias, Minatitlán, Veracruz</p>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<div class="wa-float">
+  <span class="wa-tip">Reservar por WhatsApp</span>
+  <a href="https://wa.me/529222030583?text=Hola%2C%20quiero%20reservar%20un%20viaje%20con%20Tur%C3%ADsticos%20del%20Norte"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="wa-btn"
+     aria-label="Contactar por WhatsApp">
+    <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true">
+      <path fill="#fff" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+    </svg>
+  </a>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
